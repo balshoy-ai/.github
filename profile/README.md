@@ -1,4 +1,4 @@
-## What is balshoy? 👋
+## What is Balshoy AI? 👋
 
 The conceptual evolution of artificial intelligence is transforming it into a synergistic system akin to a symphony orchestra, where each component operates in harmony according to its designated function. However, unlike traditional Mixture of Experts (MoE) architectures that route tokens between internal experts within a single monolithic model, **balshoy** implements an **Event-Driven Multi-Agent Mesh**. Here, models are not hidden layers but independent microservices with distinct frameworks, GPU allocations, and repositories, coordinated through an asynchronous message broker rather than dense weights.
 
